@@ -1,4 +1,4 @@
-<html> 
+[Make sure to join us in our journey](https://cutt.ly/gempire)<html> 
 <h1> Gengar's Empire </h1>
 <h2> Hey There , thanks for visiting us  </h2>
 <body> We, Gengar's Empire are a discord community that devotes towards pokemon fans. we help people in pokemon Discord bots like <a href = https://poketwo.net/ > poketwo </a> , and little more bots like "Dank memer" , "owo" . 
